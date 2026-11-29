@@ -30,13 +30,6 @@ The clip contains **68 saved states spanning 0–2.799 µs**, with an initial bu
 
 The pressure waves and collapse-induced loading produce a localized indentation superimposed on the overall wall motion.
 
-### Earlier archived collapse snapshots
-
-<figure class="simulation-figure">
-  <a href="{{ '/assets/simulations/hypere-bubble-collapse.png' | relative_url }}"><img src="{{ '/assets/simulations/hypere-bubble-collapse.png' | relative_url }}" alt="Four archived bubble-collapse snapshots, with density above and signed solid shear stress below." width="1943" height="862" loading="lazy"></a>
-  <figcaption>Four states from an earlier archived calculation, distinct from the new animation above. Top: density in kg/m³. Bottom: signed solid shear stress S₁₂/P₀. The bubble contour is α<sub>g</sub> = 0.5. This 512 × 256 calculation is mirrored about y = 0; t* and stress retain its original solver normalization.</figcaption>
-</figure>
-
 ## Rotating solid: strong tangential shear
 
 <p class="simulation-takeaway"><strong>What this shows:</strong> The solid responds to a sharp change in rotational speed. The evolving density pattern makes that response visible at two saved times.</p>
