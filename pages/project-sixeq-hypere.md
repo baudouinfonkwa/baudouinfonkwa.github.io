@@ -16,23 +16,25 @@ A research solver for compressible mixtures of fluids and deformable solids, dev
 
 ## Shock-driven bubble collapse near a deformable solid
 
-<p class="simulation-takeaway"><strong>What this shows:</strong> A collapsing bubble transfers loading through the liquid to a nearby solid and generates shear inside it. The animation follows the coupled response of the gas, liquid, and solid.</p>
+<p class="simulation-takeaway"><strong>What this shows:</strong> A shock-driven gas bubble collapses in water near a viscoplastic iron wall. The animation connects the fluid pressure and wave field to motion, shear stress, and deformation in the iron.</p>
 
 <figure class="simulation-figure">
-<video class="simulation-video" width="2264" height="1272" controls autoplay muted loop playsinline preload="metadata" aria-label="Density and shear-stress animation during bubble collapse near a deformable solid" poster="{{ '/assets/simulations/solid-bubble-collapse-poster.jpg' | relative_url }}">
-  <source src="{{ '/assets/simulations/solid-bubble-collapse.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/simulations/solid-bubble-collapse.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
+<video class="simulation-video" width="1600" height="900" controls autoplay muted loop playsinline preload="metadata" aria-label="Shock-driven bubble collapse near viscoplastic iron: pressure and numerical schlieren, iron speed and signed shear stress, and wall-surface displacement" poster="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29-poster.png' | relative_url }}">
+  <source src="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}" type="video/mp4">
+  <a href="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
 </video>
-  <figcaption>Actual archived fluid–solid simulation. Upper half: density. Lower half: the original logarithmic absolute shear-stress diagnostic, labelled <code>log10abs12</code>. Original solver-normalized color scales are retained. Playback time is not physical simulation time.</figcaption>
+  <figcaption>Iron–water–air simulation. Left: pressure (top) and numerical schlieren (bottom). Centre: speed in the iron-dominated region (top) and signed mixture deviatoric shear stress s<sub>12</sub> (bottom, MPa, symmetric logarithmic colour scale). Right: displacement of the iron volume-fraction 0.5 surface from its initial position, in µm.</figcaption>
 </figure>
 
-The gas bubble deforms and collapses as the liquid loads the nearby solid. This animation illustrates the coupled response; no synthetic motion or interpolated simulation frames have been added.
+The clip contains **68 saved states spanning 0–2.799 µs**, with an initial bubble radius of **0.5 mm**. The calculation uses a fixed AMR hierarchy with a finest equivalent resolution of **4096 × 2048** in the refined band. It is a two-dimensional Cartesian half-domain, reflected about y = 0 for display; s<sub>12</sub> changes sign under that reflection. Wall-surface displacement includes overall wall motion and local indentation. Saved states are held in time, with no interpolated physical states.
 
-### Static results: selected collapse snapshots
+The pressure waves and collapse-induced loading produce a localized indentation superimposed on the overall wall motion.
+
+### Earlier archived collapse snapshots
 
 <figure class="simulation-figure">
   <a href="{{ '/assets/simulations/hypere-bubble-collapse.png' | relative_url }}"><img src="{{ '/assets/simulations/hypere-bubble-collapse.png' | relative_url }}" alt="Four archived bubble-collapse snapshots, with density above and signed solid shear stress below." width="1943" height="862" loading="lazy"></a>
-  <figcaption>Four archived states from the bubble-collapse case. Top: density in kg/m³. Bottom: signed solid shear stress S₁₂/P₀. The bubble contour is α<sub>g</sub> = 0.5. The 512 × 256 calculation is mirrored about y = 0; t* and stress retain the solver normalization. These static plots use a signed stress scale; the movie uses the logarithmic absolute-stress diagnostic.</figcaption>
+  <figcaption>Four states from an earlier archived calculation, distinct from the new animation above. Top: density in kg/m³. Bottom: signed solid shear stress S₁₂/P₀. The bubble contour is α<sub>g</sub> = 0.5. This 512 × 256 calculation is mirrored about y = 0; t* and stress retain its original solver normalization.</figcaption>
 </figure>
 
 ## Rotating solid: strong tangential shear

@@ -47,12 +47,12 @@ description: "Baudouin Fonkwa — computational fluid dynamics, multiphase flow,
     <article class="card">
       <p class="eyebrow">Six-equation model</p>
       <h3>Hyperelastic/viscoplastic solids</h3>
-      <video class="project-preview simulation-video" width="2264" height="1272" controls autoplay muted loop playsinline preload="metadata" aria-label="Bubble collapse near a deformable solid" poster="{{ '/assets/simulations/solid-bubble-collapse-poster.jpg' | relative_url }}">
-  <source src="{{ '/assets/simulations/solid-bubble-collapse.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/simulations/solid-bubble-collapse.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
+      <video class="project-preview simulation-video" width="1600" height="900" controls autoplay muted loop playsinline preload="metadata" aria-label="Bubble collapse in water near viscoplastic iron, showing pressure, schlieren, speed, shear stress, and wall displacement" poster="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29-poster.png' | relative_url }}">
+  <source src="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}" type="video/mp4">
+  <a href="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
 </video>
-      <p>Animation of shock-driven bubble collapse near a deformable solid, plus a rotating-solid example. Solver source remains private.</p>
-      <p><strong>Focus:</strong> compressible flow, hyperelastic solids</p>
+      <p>Shock-driven bubble collapse in water near viscoplastic iron: pressure, numerical schlieren, shear stress, and wall deformation. Also includes a rotating-solid example. Solver source remains private.</p>
+      <p><strong>Focus:</strong> compressible flow, hyperelasticity, viscoplasticity</p>
       <a href="{{ '/pages/project-sixeq-hypere' | relative_url }}">Fluid–solid simulation gallery →</a>
     </article>
   </div>
