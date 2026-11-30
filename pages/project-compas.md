@@ -23,9 +23,9 @@ My public contribution to **COMPAS** focuses on `SIXEQS_IE_NPHASE`, the internal
 An archived three-phase, internal-energy six-equation calculation follows a liquid droplet striking a rigid wall. Play the actual density-field animation below to follow its deformation and spreading.
 
 <figure class="simulation-figure">
-<video class="simulation-video" width="2264" height="1272" controls autoplay muted loop playsinline preload="metadata" aria-label="Density animation of a droplet impacting a rigid wall" poster="{{ '/assets/simulations/fluid-droplet-impact-poster.jpg' | relative_url }}">
+<video controlslist="nodownload" class="simulation-video" width="2264" height="1272" controls autoplay muted loop playsinline preload="metadata" aria-label="Density animation of a droplet impacting a rigid wall" poster="{{ '/assets/simulations/fluid-droplet-impact-poster.jpg' | relative_url }}">
   <source src="{{ '/assets/simulations/fluid-droplet-impact.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/simulations/fluid-droplet-impact.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
+  Your browser does not support embedded video.
 </video>
   <figcaption>Actual archived droplet-impact output, converted from the original movie without inserting intermediate frames. Density retains the original solver-normalized color scale. The rigid wall is on the right; the lower boundary is the symmetry plane. Playback time is not physical simulation time.</figcaption>
 </figure>

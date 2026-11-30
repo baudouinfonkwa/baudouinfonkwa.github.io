@@ -19,9 +19,9 @@ A research solver for compressible mixtures of fluids and deformable solids, dev
 <p class="simulation-takeaway"><strong>What this shows:</strong> A shock-driven gas bubble collapses in water near a viscoplastic iron wall. The animation connects the fluid pressure and wave field to motion, shear stress, and deformation in the iron.</p>
 
 <figure class="simulation-figure">
-<video class="simulation-video" width="1600" height="900" controls autoplay muted loop playsinline preload="metadata" aria-label="Shock-driven bubble collapse near viscoplastic iron: pressure and numerical schlieren, iron speed and signed shear stress, and wall-surface displacement" poster="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29-poster.png' | relative_url }}">
+<video controlslist="nodownload" class="simulation-video" width="1600" height="900" controls autoplay muted loop playsinline preload="metadata" aria-label="Shock-driven bubble collapse near viscoplastic iron: pressure and numerical schlieren, iron speed and signed shear stress, and wall-surface displacement" poster="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29-poster.png' | relative_url }}">
   <source src="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
+  Your browser does not support embedded video.
 </video>
   <figcaption>Iron–water–air simulation. Left: pressure (top) and numerical schlieren (bottom). Centre: speed in the iron-dominated region (top) and signed mixture deviatoric shear stress s<sub>12</sub> (bottom, MPa, symmetric logarithmic colour scale). Right: displacement of the iron volume-fraction 0.5 surface from its initial position, in µm.</figcaption>
 </figure>
@@ -29,6 +29,26 @@ A research solver for compressible mixtures of fluids and deformable solids, dev
 The clip contains **68 saved states spanning 0–2.799 µs**, with an initial bubble radius of **0.5 mm**. The calculation uses a fixed AMR hierarchy with a finest equivalent resolution of **4096 × 2048** in the refined band. It is a two-dimensional Cartesian half-domain, reflected about y = 0 for display; s<sub>12</sub> changes sign under that reflection. Wall-surface displacement includes overall wall motion and local indentation. Saved states are held in time, with no interpolated physical states.
 
 The pressure waves and collapse-induced loading produce a localized indentation superimposed on the overall wall motion.
+
+  <h2 id="plate-plate-impact">Plate–plate impact</h2>
+  <p>An aluminium plate strikes a titanium plate from left to right. The animation follows the evolving material geometry and pressure waves as the plates deform.</p>
+  <figure class="simulation-figure">
+    <video controlslist="nodownload" class="simulation-video impact-video" width="1000" height="1400" controls autoplay muted loop playsinline preload="metadata" aria-label="Aluminium plate striking a titanium plate from left to right: material geometry and pressure in the solids, from zero to 80.04 microseconds" poster="{{ '/assets/simulations/plate-plate-impact-2026-11-30-poster.jpg' | relative_url }}">
+      <source src="{{ '/assets/simulations/plate-plate-impact-2026-11-30.mp4' | relative_url }}" type="video/mp4">
+      Your browser does not support embedded video.
+    </video>
+    <figcaption>Aluminium–titanium impact, 0–80.04 µs, using 228 saved states. Left: material geometry. Right: mixture pressure in the solids, in GPa on a logarithmic scale. Solid outlines show current boundaries; dashed outlines show initial boundaries. </figcaption>
+  </figure>
+
+  <h2 id="ball-plate-impact">Ball–plate impact</h2>
+  <p>A circular iron projectile strikes an aluminium plate. The animation follows projectile flattening, localized plate deformation, and the evolving pressure field.</p>
+  <figure class="simulation-figure">
+    <video controlslist="nodownload" class="simulation-video impact-video" width="1600" height="1000" controls autoplay muted loop playsinline preload="metadata" aria-label="Iron projectile striking an aluminium plate: material geometry and pressure in the solids, from zero to 38.48 microseconds" poster="{{ '/assets/simulations/ball-plate-impact-2026-11-30-poster.jpg' | relative_url }}">
+      <source src="{{ '/assets/simulations/ball-plate-impact-2026-11-30.mp4' | relative_url }}" type="video/mp4">
+      Your browser does not support embedded video.
+    </video>
+    <figcaption>Iron–aluminium impact, 0–38.48 µs, using 48 saved states. The circular projectile represents a disk in this 2D calculation. Left: material geometry. Right: mixture pressure in the solids, in GPa on a logarithmic scale. Solid outlines show current boundaries; dashed outlines show initial boundaries. </figcaption>
+  </figure>
 
 ## Rotating solid: strong tangential shear
 

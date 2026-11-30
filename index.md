@@ -36,9 +36,9 @@ description: "Baudouin Fonkwa — computational fluid dynamics, multiphase flow,
     <article class="card">
       <p class="eyebrow">Six-equation fluid solver</p>
       <h3>Compressible multiphase flow</h3>
-      <video class="project-preview simulation-video" width="2264" height="1272" controls autoplay muted loop playsinline preload="metadata" aria-label="Droplet-impact density animation" poster="{{ '/assets/simulations/fluid-droplet-impact-poster.jpg' | relative_url }}">
+      <video controlslist="nodownload" class="project-preview simulation-video" width="2264" height="1272" controls autoplay muted loop playsinline preload="metadata" aria-label="Droplet-impact density animation" poster="{{ '/assets/simulations/fluid-droplet-impact-poster.jpg' | relative_url }}">
   <source src="{{ '/assets/simulations/fluid-droplet-impact.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/simulations/fluid-droplet-impact.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
+  Your browser does not support embedded video.
 </video>
       <p>Droplet-impact animation and my public COMPAS contribution: internal-energy N-phase modeling with pressure, thermal, and chemical relaxation.</p>
       <p><strong>Stack:</strong> C++, AMReX, MPI</p>
@@ -47,9 +47,9 @@ description: "Baudouin Fonkwa — computational fluid dynamics, multiphase flow,
     <article class="card">
       <p class="eyebrow">Six-equation model</p>
       <h3>Hyperelastic/viscoplastic solids</h3>
-      <video class="project-preview simulation-video" width="1600" height="900" controls autoplay muted loop playsinline preload="metadata" aria-label="Bubble collapse in water near viscoplastic iron, showing pressure, schlieren, speed, shear stress, and wall displacement" poster="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29-poster.png' | relative_url }}">
+      <video controlslist="nodownload" class="project-preview simulation-video" width="1600" height="900" controls autoplay muted loop playsinline preload="metadata" aria-label="Bubble collapse in water near viscoplastic iron, showing pressure, schlieren, speed, shear stress, and wall displacement" poster="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29-poster.png' | relative_url }}">
   <source src="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/simulations/solid-bubble-collapse-2026-11-29.mp4' | relative_url }}">Download the simulation animation (MP4)</a>
+  Your browser does not support embedded video.
 </video>
       <p>Shock-driven bubble collapse in water near viscoplastic iron: pressure, numerical schlieren, shear stress, and wall deformation. Also includes a rotating-solid example. Solver source remains private.</p>
       <p><strong>Focus:</strong> compressible flow, hyperelasticity, viscoplasticity</p>
@@ -62,6 +62,31 @@ description: "Baudouin Fonkwa — computational fluid dynamics, multiphase flow,
     <p>Explore spherical bubble dynamics with viscosity, surface tension, and Neo-Hookean elasticity. Compare compressible and incompressible models, change the loading, and download the trajectory.</p>
     <a href="{{ '/pages/bubble-solver' | relative_url }}">Run the bubble solver →</a>
   </article>
+</section>
+
+<section id="impact-simulations" class="section" aria-labelledby="impact-heading">
+  <h2 id="impact-heading">High-speed impact simulations</h2>
+  <p>Two examples of deformable solids interacting in air, computed with the COMPAS six-equation model. Both impacts start at 1,000 m/s. These are two-dimensional Cartesian calculations with full three-dimensional constitutive tensors and viscoplastic solid response.</p>
+
+  <h3 id="plate-plate-impact"><a href="{{ '/pages/project-sixeq-hypere' | relative_url }}#plate-plate-impact">Plate–plate impact</a></h3>
+  <p>An aluminium plate strikes a titanium plate from left to right. The animation follows the evolving material geometry and pressure waves as the plates deform.</p>
+  <figure class="simulation-figure">
+    <video controlslist="nodownload" class="simulation-video impact-video" width="1000" height="1400" controls autoplay muted loop playsinline preload="metadata" aria-label="Aluminium plate striking a titanium plate from left to right: material geometry and pressure in the solids, from zero to 80.04 microseconds" poster="{{ '/assets/simulations/plate-plate-impact-2026-11-30-poster.jpg' | relative_url }}">
+      <source src="{{ '/assets/simulations/plate-plate-impact-2026-11-30.mp4' | relative_url }}" type="video/mp4">
+      Your browser does not support embedded video.
+    </video>
+    <figcaption>Aluminium–titanium impact, 0–80.04 µs, using 228 saved states. Left: material geometry. Right: mixture pressure in the solids, in GPa on a logarithmic scale. Solid outlines show current boundaries; dashed outlines show initial boundaries. <a href="{{ '/pages/project-sixeq-hypere' | relative_url }}#plate-plate-impact">Explore the six-equation HyperE model →</a></figcaption>
+  </figure>
+
+  <h3 id="ball-plate-impact"><a href="{{ '/pages/project-sixeq-hypere' | relative_url }}#ball-plate-impact">Ball–plate impact</a></h3>
+  <p>A circular iron projectile strikes an aluminium plate. The animation follows projectile flattening, localized plate deformation, and the evolving pressure field.</p>
+  <figure class="simulation-figure">
+    <video controlslist="nodownload" class="simulation-video impact-video" width="1600" height="1000" controls autoplay muted loop playsinline preload="metadata" aria-label="Iron projectile striking an aluminium plate: material geometry and pressure in the solids, from zero to 38.48 microseconds" poster="{{ '/assets/simulations/ball-plate-impact-2026-11-30-poster.jpg' | relative_url }}">
+      <source src="{{ '/assets/simulations/ball-plate-impact-2026-11-30.mp4' | relative_url }}" type="video/mp4">
+      Your browser does not support embedded video.
+    </video>
+    <figcaption>Iron–aluminium impact, 0–38.48 µs, using 48 saved states. The circular projectile represents a disk in this 2D calculation. Left: material geometry. Right: mixture pressure in the solids, in GPa on a logarithmic scale. Solid outlines show current boundaries; dashed outlines show initial boundaries. <a href="{{ '/pages/project-sixeq-hypere' | relative_url }}#ball-plate-impact">Explore the six-equation HyperE model →</a></figcaption>
+  </figure>
 </section>
 
 <section class="section" aria-labelledby="publication-heading">

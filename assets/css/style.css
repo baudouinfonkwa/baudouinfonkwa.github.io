@@ -82,6 +82,8 @@ button:disabled { opacity:.55; cursor:default; }
 .solver-settings[open] summary { margin-bottom:24px; }
 
 .simulation-figure video { display:block; width:100%; height:auto; background:#111827; border:1px solid var(--border); border-radius:8px; }
+.simulation-figure .impact-video { max-height:min(85vh,900px); background:white; }
+#impact-simulations, #plate-plate-impact, #ball-plate-impact { scroll-margin-top:140px; }
 .simulation-video { object-fit:contain; }
 .equation-system { max-width:100%; overflow-x:auto; margin:20px 0; padding:16px; border:1px solid var(--border); border-radius:8px; background:var(--card); }
 .equation-system .katex-display { display:block; width:max-content; min-width:100%; }
